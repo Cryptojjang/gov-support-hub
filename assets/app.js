@@ -97,6 +97,7 @@
         <p>소상공인·예비창업자·초기 창업기업을 위한 공고를 매일 모아 요약하고, 신청 서류 초안까지 만들어 드립니다.</p>
         <form class="search-big" id="heroSearch"><input name="q" placeholder="예: 소상공인 경영개선, 예비창업패키지, 서울 마케팅" autocomplete="off"><button>검색</button></form>
       </section>
+      <a class="alimi-banner" href="https://jiwon-alimi.pages.dev/" target="_blank" rel="noopener" style="display:flex;align-items:center;gap:14px;background:#ffd43b;color:#111;text-decoration:none;border-radius:18px;padding:16px 20px;margin:14px 0 4px;font-weight:800;box-shadow:0 4px 14px rgba(0,0,0,.08)"><span style="font-size:34px;line-height:1">🔔</span><span style="flex:1"><span style="display:block;font-size:20px">내 조건에 맞는 공고만, 매일 아침 알림 받기</span><span style="display:block;font-size:15px;font-weight:600;opacity:.8">지역·분야만 고르면 오전 8시 텔레그램으로 · 무료 · 가입 없음</span></span><span style="background:#111;color:#fff;border-radius:999px;padding:8px 14px;font-size:15px;white-space:nowrap">신청 →</span></a>
       <div class="stats">
         <div class="stat" data-go="all"><div class="n">${items.length.toLocaleString()}</div><div class="l">모집 중인 공고</div></div>
         <div class="stat new" data-go="new"><div class="n">${fresh.length}</div><div class="l">최근 3일 신규</div></div>
