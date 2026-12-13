@@ -59,7 +59,7 @@ for (const s of subs) {
     parts.push(pick.map((i, k) => line(i, k + 1)).join('\n\n'));
   }
   if (urgent.length) parts.push('⏰ 마감 임박 (내 조건 공고)\n' + urgent.map(i => `• [${alimiDday(i.end, today)}] ${a(HUB + i.id, cut(i.title, 50))}`).join('\n'));
-  parts.push(`👉 ${a(SITE + condQuery(s.cond || {}), `내 맞춤 공고 ${matched.length}건 전체 보기 · 조건 바꾸기`)}\n그만 받기: /stop`);
+  parts.push(`👉 ${a(SITE + condQuery(s.cond || {}), `내 맞춤 공고 ${matched.length}건 전체 보기 · 조건 바꾸기`)}\n📚 ${a('https://gov-support-hub-kr.vercel.app/?src=tg_alimi', `전 분야 지원사업 ${items.length}건 모아보기`)}\n그만 받기: /stop`);
   parts.push('※ 신청 전 원문 공고를 꼭 확인하세요.');
   messages.push({ chatId: s.chatId, text: parts.join('\n\n'), html: true, ids: first ? matched.map(i => i.id) : fresh.map(i => i.id) });
 }
